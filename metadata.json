@@ -1,0 +1,6 @@
+{
+  "name": "DentalCare",
+  "description": "Boutique restorative, cosmetic, and preventive dental clinic offering individualized care in a calm architectural setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
